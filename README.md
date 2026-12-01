@@ -7,6 +7,7 @@ Olá, eu sou Nadijane de Souza Santos 👋
 📊 Data Analytics | Cloud Computing | Cyber Security
 
 💼 Sobre Mim
+
 Graduada em Análise e Desenvolvimento de Sistemas.
 
 Profissional com experiência em Saúde, Cloud Computing e Desenvolvimento de Parceiros AWS.
