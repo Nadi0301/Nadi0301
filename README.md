@@ -20,11 +20,17 @@ Relacionamento com canais
 ✅ AWS Certified Developer
 
 🚀 Tecnologias
+
 AWS
+
 Python
+
 SQL
+
 Power BI
+
 Docker
+
 Git
 GitHub
 JavaScript
