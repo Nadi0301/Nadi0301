@@ -1,4 +1,3 @@
-<img width="363" height="2268" alt="image" src="https://github.com/user-attachments/assets/5c68ccb9-9627-4dc0-adaf-b431e2d5169c" />
 Olá, eu sou Nadijane de Souza Santos 👋
 Sobre mim
 Graduada em Análise e Desenvolvimento de Sistemas.
