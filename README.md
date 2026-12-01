@@ -1,5 +1,11 @@
 Olá, eu sou Nadijane de Souza Santos 👋
 
+☁️ AWS Certified Cloud Practitioner
+
+☁️ AWS Certified Developer
+
+📊 Data Analytics | Cloud Computing | Cyber Security
+
 💼 Sobre Mim
 Graduada em Análise e Desenvolvimento de Sistemas.
 
