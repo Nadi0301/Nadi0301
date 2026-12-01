@@ -8,9 +8,13 @@ Profissional com experiência em Saúde, Cloud Computing e Desenvolvimento de Pa
 Atualmente atuo na Ingram Micro apoiando parceiros AWS, realizando:
 
 Prospecção de parceiros
+
 Onboarding
+
 Apresentações de programas AWS
+
 Desenvolvimento de negócios
+
 Relacionamento com canais
 
 ☁️ Certificações
@@ -32,8 +36,11 @@ Power BI
 Docker
 
 Git
+
 GitHub
+
 JavaScript
+
 TypeScript
 
 📊 Principais Projetos
