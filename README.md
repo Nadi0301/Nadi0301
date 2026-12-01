@@ -1,4 +1,5 @@
 Olá, eu sou Nadijane de Souza Santos 👋
+
 💼 Sobre Mim
 Graduada em Análise e Desenvolvimento de Sistemas.
 
@@ -11,7 +12,9 @@ Onboarding
 Apresentações de programas AWS
 Desenvolvimento de negócios
 Relacionamento com canais
+
 ☁️ Certificações
+
 ✅ AWS Certified Cloud Practitioner
 
 ✅ AWS Certified Developer
@@ -26,7 +29,9 @@ Git
 GitHub
 JavaScript
 TypeScript
+
 📊 Principais Projetos
+
 🔐 SecOps Assistido
 Projeto de detecção e análise automatizada de logs utilizando CloudTrail, Python e Docker.
 
