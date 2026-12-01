@@ -44,5 +44,7 @@ Business Intelligence
 Cloud Operations
 Cyber Security
 Contato 11-9946615698 ou 71-991584623
+
 LinkedIn: www.linkedin.com/in/nadijane-souza-
+
 GitHub: https://github.com/Nadi0301
